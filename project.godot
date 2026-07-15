@@ -1,0 +1,16 @@
+; Engine configuration file.
+; Minimal Godot 4.3 project used as the CheckPoint build target.
+
+config_version=5
+
+[application]
+
+config/name="checkpoint-godot-test"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

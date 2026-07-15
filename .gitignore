@@ -1,0 +1,4 @@
+# Godot 4+ import cache and build output
+.godot/
+/build/
+*.tmp

@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://cq2n8x3k5p1a0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1"]
+font_size = 40
+
+[node name="Main" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 160.0
+offset_top = 240.0
+offset_right = 960.0
+offset_bottom = 320.0
+text = "CheckPoint — Godot build OK"
+label_settings = SubResource("LabelSettings_1")
