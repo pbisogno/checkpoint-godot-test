@@ -10,5 +10,5 @@ offset_left = 160.0
 offset_top = 240.0
 offset_right = 960.0
 offset_bottom = 320.0
-text = "CheckPoint — Godot build OK"
+text = "CheckPoint — loadtest b06"
 label_settings = SubResource("LabelSettings_1")
