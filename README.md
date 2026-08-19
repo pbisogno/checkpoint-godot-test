@@ -19,3 +19,5 @@ and uploads the resulting web build as the artifact.
 godot --headless --import
 godot --headless --export-release Web build/web/index.html
 ```
+
+Load-test source branch: b08 — the Label above carries this marker into the exported .pck.
